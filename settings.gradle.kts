@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "SeasonWallpaper"
+rootProject.name = "Cwall"
 include(":app")
